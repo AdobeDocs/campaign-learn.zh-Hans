@@ -1,5 +1,5 @@
 ---
-title: 针对标准 SMPP 提供商设置短信帐户
+title: 为标准SMPP提供商设置短信帐户
 description: 了解如何使用 Adobe Campaign 设置 SMPP 帐户，如何分析短信投放结果，以及根据 SMPP 提供商的规范自定义 SR 处理。 
 feature: SMS
 thumbnail: 343607.jpg
@@ -28,10 +28,10 @@ role_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '121'
-ht-degree: 100%
+ht-degree: 91%
 ---
 # 针对标准 SMPP 提供商设置短信帐户
 

@@ -1,5 +1,5 @@
 ---
-title: 从Adobe Campaign迁移后，Campaign Standard v8快速入门 — 概述
+title: 从Campaign Standard迁移Adobe Campaign v8
 description: 这些教程将指导您完成开始使用新的Campaign v8应用程序所需的步骤。
 team: TM
 role: User, Admin, Developer
@@ -25,9 +25,9 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
-source-wordcount: '197'
+source-wordcount: '192'
 ht-degree: 7%
 ---
 # 从Adobe Campaign迁移后，Campaign Standard v8快速入门 — 概述

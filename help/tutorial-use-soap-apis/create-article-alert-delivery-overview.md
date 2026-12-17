@@ -1,5 +1,5 @@
 ---
-title: 创建文章提醒投放 - 概述
+title: 创建文章提醒投放 — 概述
 description: 了解如何创建工作流，通过电子邮件投放向收件人发出他们订阅的任何新文章的提醒。
 feature: Workflows, Targeting Activity, Query Editor
 doc-type: feature video
@@ -29,10 +29,10 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '108'
-ht-degree: 71%
+ht-degree: 65%
 ---
 # 创建文章提醒投放 - 概述
 

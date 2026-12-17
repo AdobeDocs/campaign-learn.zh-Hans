@@ -1,5 +1,5 @@
 ---
-title: 营销人员借助 Adobe Campaign 取得成功的十大最佳实践
+title: Adobe Campaign成功营销人员的十大最佳实践
 description: 了解十大最佳实践，它们有助于使用 Adobe Campaign 的从业人员解锁并加快数字消费者转型，为其客户提供更好的体验。
 doc-type: article
 feature: Personalization, Campaigns, Subscriptions, Deliverability
@@ -41,10 +41,10 @@ topic_v2:
     internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '1354'
-ht-degree: 100%
+ht-degree: 99%
 ---
 # 营销人员借助 [!DNL Adobe Campaign] 取得成功的十大最佳实践
 

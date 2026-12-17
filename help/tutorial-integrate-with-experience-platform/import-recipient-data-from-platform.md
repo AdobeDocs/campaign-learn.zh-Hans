@@ -1,5 +1,5 @@
 ---
-title: 将收件人数据从 Experience Platform 导入 Campaign
+title: 将收件人数据从Experience Platform导入Campaign
 description: 了解如何在 Adobe Campaign 中配置外部帐户，以将收件人数据从 Adobe Experience Platform 导入 Campaign。 了解如何创建工作流以上传和锁定从 Experience Platform 接收的收件人。
 feature: Data Management, Workflows
 jira: KT-8173
@@ -31,10 +31,10 @@ level_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '92'
-ht-degree: 100%
+ht-degree: 91%
 ---
 # 从 Experience Platform 导入收件人数据并发送电子邮件
 

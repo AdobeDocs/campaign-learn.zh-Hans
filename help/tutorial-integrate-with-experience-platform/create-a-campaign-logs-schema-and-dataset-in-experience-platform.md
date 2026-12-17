@@ -1,5 +1,5 @@
 ---
-title: 在 Adobe Experience Platform 中创建活动日志架构和数据集
+title: 创建Campaign日志模式和数据集
 description: 了解如何在 Adobe Experience Platform 中创建可用于将营销活动日志数据摄取到 Platform 的架构和数据集。
 feature: Data Management
 jira: KT-8161
@@ -28,10 +28,10 @@ level_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
-source-wordcount: '68'
-ht-degree: 100%
+source-wordcount: '63'
+ht-degree: 90%
 ---
 # 在 Adobe Experience Platform 中创建活动日志架构和数据集
 

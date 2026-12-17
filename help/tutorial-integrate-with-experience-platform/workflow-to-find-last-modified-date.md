@@ -1,5 +1,5 @@
 ---
-title: 创建导出工作流（第 1 部分） - 查找收件人列表的上次修改日期
+title: 创建导出工作流 — 查找上次修改日期
 description: 在“创建导出工作流”教程的第一部分中，了解如何创建工作流，以查找从 Experience Platform 区段创建的收件人列表的上次修改日期。
 feature: Data Management, Workflows
 jira: KT-8162
@@ -33,10 +33,10 @@ level_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
-source-wordcount: '123'
-ht-degree: 100%
+source-wordcount: '116'
+ht-degree: 92%
 ---
 # 创建导出工作流（第 1 部分） - 查找收件人列表的上次修改日期
 

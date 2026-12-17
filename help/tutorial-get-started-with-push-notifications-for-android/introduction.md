@@ -1,5 +1,5 @@
 ---
-title: Android 推送通知入门 - 简介
+title: Android推送通知入门
 description: 本教程将指导您完成从 Adobe Campaign 发送推送通知以及在 Android™ 应用程序中接收这些通知所涉及的步骤。
 feature: Push
 jira: KT-6438
@@ -33,10 +33,10 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
-source-wordcount: '331'
-ht-degree: 100%
+source-wordcount: '329'
+ht-degree: 98%
 ---
 # Android 推送通知入门 - 简介
 

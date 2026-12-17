@@ -1,5 +1,5 @@
 ---
-title: 最大限度地提高电子邮件投资回报率，并了解实现订阅者重新参与的最佳实践
+title: 最大限度地提高电子邮件ROI并提高订阅者重新参与
 description: 了解如何最大限度地提高电子邮件投资回报率，并了解实现订阅者重新参与的最佳实践。 了解提高订阅者参与度的策略，并了解电子邮件促销活动的整体成功情况。
 solution: Campaign
 role: User
@@ -34,9 +34,9 @@ topic_v2:
     internal-label: Data collection
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
-source-wordcount: '1474'
+source-wordcount: '1471'
 ht-degree: 0%
 ---
 # 电子邮件ROI和实现订阅者重新参与的最佳实践

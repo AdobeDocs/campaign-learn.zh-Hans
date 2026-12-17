@@ -1,5 +1,5 @@
 ---
-title: 创建多渠道活动
+title: 创建多渠道营销活动
 description: 了解如何根据收件人的首选渠道，使用电子邮件、短信和直邮投放创建多渠道营销活动。
 feature: Workflows
 jira: KT-7794
@@ -30,10 +30,10 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '88'
-ht-degree: 100%
+ht-degree: 95%
 ---
 # 创建多渠道活动
 
