@@ -1,5 +1,5 @@
 ---
-title: 创建跨渠道营销活动
+title: 创建跨渠道活动
 description: 了解如何根据客户与首次投放的交互情况，使用电子邮件和直邮投放创建跨渠道营销活动。
 feature: Workflows
 jira: KT-7798
@@ -30,10 +30,10 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '89'
-ht-degree: 100%
+ht-degree: 95%
 ---
 # 创建跨渠道活动
 
@@ -41,4 +41,4 @@ ht-degree: 100%
 
 了解如何根据客户与首次投放的交互情况，使用电子邮件和直邮投放创建跨渠道营销活动。
 
->[!VIDEO](https://video.tv.adobe.com/v/3429350?captions=chi_hans&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/335607?quality=12&learn=on){transcript=true}

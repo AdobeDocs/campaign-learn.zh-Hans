@@ -1,5 +1,5 @@
 ---
-title: 使用 Experience Platform Mobile SDK 配置推送渠道
+title: 使用Experience Platform Mobile SDK配置推送
 description: 了解如何使用 Experience Cloud Mobile SDK 配置推送渠道。
 feature: Push
 jira: KT-7960
@@ -28,13 +28,13 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
-source-wordcount: '47'
-ht-degree: 100%
+source-wordcount: '44'
+ht-degree: 84%
 ---
 # 使用 Experience Platform Mobile SDK 配置推送渠道
 
 此视频介绍了如何配置和安装 Adobe Experience Platform Mobile SDK。
 
->[!VIDEO](https://video.tv.adobe.com/v/326583?captions=chi_hans&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/27699?quality=12&learn=on){transcript=true}

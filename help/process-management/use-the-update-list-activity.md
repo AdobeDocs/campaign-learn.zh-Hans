@@ -1,5 +1,5 @@
 ---
-title: 使用更新列表活动通过工作流创建列表
+title: 使用更新列表创建工作流列表
 description: 了解 Adobe Campaign 中列表的概念，并了解如何使用工作流中的更新列表活动创建列表。
 feature: Workflows, Targeting Activity, Query Editor
 jira: KT-7840
@@ -32,13 +32,13 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
-source-wordcount: '70'
-ht-degree: 100%
+source-wordcount: '66'
+ht-degree: 87%
 ---
 # 使用更新列表活动通过工作流创建列表
 
 了解 Adobe Campaign 中列表的概念，并了解如何使用工作流中的更新列表活动创建列表。
 
->[!VIDEO](https://video.tv.adobe.com/v/3426466?captions=chi_hans&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/334909?quality=12&learn=on){transcript=true}

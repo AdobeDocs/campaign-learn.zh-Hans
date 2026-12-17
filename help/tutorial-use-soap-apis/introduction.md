@@ -1,5 +1,5 @@
 ---
-title: 在工作流中使用 SOAP API - 简介
+title: 在工作流中使用SOAP API — 简介
 description: 了解如何使用 Adobe Campaign Soap API 并根据通过 API 收到的数据创建高级投放工作流。
 feature: API
 jira: KT-7772
@@ -25,15 +25,15 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '67'
-ht-degree: 100%
+ht-degree: 91%
 ---
 # 在工作流中使用 SOAP API - 简介
 
 了解如何使用 Adobe Campaign Soap API 并根据通过 API 收到的数据创建高级投放工作流。
 
->[!VIDEO](https://video.tv.adobe.com/v/3438345?captions=chi_hans&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/336639?quality=12&learn=on){transcript=true}
 
 要观看的下一个视频：[步骤 1：SOAP API 入门](/help/tutorial-use-soap-apis/get-started-with-soap-apis.md)

@@ -29,13 +29,13 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '66'
-ht-degree: 100%
+ht-degree: 89%
 ---
 # 在工作流中创建批准流程
 
 了解如何在工作流中创建批准流程，以便在启动投放之前审核并批准定位选择逻辑。
 
->[!VIDEO](https://video.tv.adobe.com/v/3442044?captions=chi_hans&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/338830?quality=12&learn=on){transcript=true}

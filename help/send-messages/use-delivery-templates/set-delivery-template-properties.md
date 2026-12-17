@@ -25,13 +25,13 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '29'
-ht-degree: 100%
+ht-degree: 86%
 ---
 # 设置投放模板属性 {#set-the-delivery-template-properties}
 
 了解如何设置投放模板属性并详细说明每个属性。
 
->[!VIDEO](https://video.tv.adobe.com/v/3443411?captions=chi_hans&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/338969?quality=12&learn=on){transcript=true}

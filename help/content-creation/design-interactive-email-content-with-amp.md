@@ -1,5 +1,5 @@
 ---
-title: 使用 AMP 定义交互式电子邮件内容
+title: 使用AMP设计交互式电子邮件内容
 description: 了解如何以 AMP 格式配置电子邮件内容。
 feature: Email, Email Design
 jira: KT-7946
@@ -33,10 +33,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '109'
-ht-degree: 100%
+ht-degree: 94%
 ---
 # 使用 AMP 定义交互式电子邮件内容
 
@@ -46,6 +46,6 @@ AMP for Email 是一新型开放源码格式，它使开发人员能够创建动
 
 以下视频介绍如何在 Adobe Campaign 中激活 AMP 并展示其用法。
 
->[!VIDEO](https://video.tv.adobe.com/v/33566?captions=chi_hans&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/29940?quality=12&learn=on){transcript=true}
 
 有关更多详细信息，请参阅[产品文档](https://experienceleague.adobe.com/docs/campaign-classic/using/sending-messages/sending-emails/defining-interactive-content.html?lang=zh-Hans#about-amp-for-email)。

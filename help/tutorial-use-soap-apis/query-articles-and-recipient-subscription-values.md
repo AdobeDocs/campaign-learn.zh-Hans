@@ -34,15 +34,15 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '82'
-ht-degree: 100%
+ht-degree: 92%
 ---
 # 查询文章和收件人订阅值
 
 了解如何使用不同的定位和过滤维度查询数据，以及如何在创建自动内容摘要投放的用例中使用交叉联接输出。
 
->[!VIDEO](https://video.tv.adobe.com/v/3452900?captions=chi_hans&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/336537?quality=12&learn=on){transcript=true}
 
 下一步：[向订阅收件人发送投放](/help/tutorial-use-soap-apis/send-delivery-to-subscribed-recipients.md)

@@ -1,5 +1,5 @@
 ---
-title: 创建文章提醒投放 - 概述
+title: 创建文章提醒投放 — 概述
 description: 了解如何创建工作流，通过电子邮件投放向收件人发出他们订阅的任何新文章的提醒。
 feature: Workflows, Targeting Activity, Query Editor
 doc-type: feature video
@@ -29,10 +29,10 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '108'
-ht-degree: 71%
+ht-degree: 65%
 ---
 # 创建文章提醒投放 - 概述
 
@@ -42,5 +42,5 @@ ht-degree: 71%
 
 *使用不同的定位和过滤维度查询数据，以及如何使用交叉联接输出。*
 
-**步骤2：**&#x200B;[向订阅的收件人发送投放](/help/tutorial-use-soap-apis/send-delivery-to-subscribed-recipients.md)
+**步骤2：**[向订阅的收件人发送投放](/help/tutorial-use-soap-apis/send-delivery-to-subscribed-recipients.md)
 *了解如何将数据联接到两个区段，创建文章提醒电子邮件，并根据从外部API收到的数据对其进行个性化设置。*

@@ -1,5 +1,5 @@
 ---
-title: Adobe Campaign v8 客户端控制台教程
+title: Campaign v8教程
 description: Adobe Campaign 提供了跨渠道客户体验设计平台，支持可视化的营销活动编排、实时互动管理和跨渠道执行。 本用户指南包含了有关 Adobe Campaign V8 客户端控制台的众多特性和功能的视频和教程。
 sub-product: Campaign V8
 feature: Overview
@@ -39,10 +39,10 @@ topic_v2:
     internal-label: Customer experience
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
-source-wordcount: '473'
-ht-degree: 100%
+source-wordcount: '470'
+ht-degree: 99%
 ---
 # Adobe Campaign v8 客户端控制台教程
 
@@ -51,7 +51,7 @@ Adobe Campaign 提供了跨渠道客户体验设计平台，支持可视化的�
 请参阅
 
 >[!INFO]
-> 您是否有疑问？ 您想与同行分享您的经验或交流想法吗？ 或者，您是否对 Adobe 团队的学习内容有任何反馈意见？ 在 [Adobe Campaign 学习社区的主题帖](https://experienceleaguecommunities.adobe.com?lang=zh_cn:443/t5/adobe-campaign-classic/join-the-discussion-on-adobe-campaign-learning/td-p/419096)中加入对话！
+> 您是否有疑问？ 您想与同行分享您的经验或交流想法吗？ 或者，您是否对 Adobe 团队的学习内容有任何反馈意见？ 在 [Adobe Campaign 学习社区的主题帖](https://experienceleaguecommunities.adobe.com:443/t5/adobe-campaign-classic/join-the-discussion-on-adobe-campaign-learning/td-p/419096)中加入对话！
 > 
 > 这些教程不是您要查找的内容？
 > 请参阅 [Adobe Campaign Web 用户界面教程](https://experienceleague.adobe.com/docs/campaign-web-learn/tutorials/overview.html?lang=zh-Hans)，获取有关如何使用 Campaign Web 用户界面的指导。

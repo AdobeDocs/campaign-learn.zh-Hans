@@ -1,5 +1,5 @@
 ---
-title: 创建导出工作流（第 2 部分）- 提取、格式化数据并将其保存到外部帐户
+title: 创建导出工作流 — 提取并保存数据
 description: 在“创建导出工作流”教程的第二部分中，您将了解如何设置导出数据的格式，以及如何将数据保存到外部帐户。
 feature: Data Management, Workflows
 jira: KT-8160
@@ -33,10 +33,10 @@ level_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
-source-wordcount: '94'
-ht-degree: 100%
+source-wordcount: '87'
+ht-degree: 90%
 ---
 # 创建导出工作流（第 2 部分）：提取数据、设置数据格式并将其保存到外部帐户
 

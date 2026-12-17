@@ -1,5 +1,5 @@
 ---
-title: 导入轮廓
+title: 导入用户档案
 description: 了解如何将轮廓导入 Adobe Campaign。
 feature: Profiles
 role: Developer
@@ -25,13 +25,13 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '20'
-ht-degree: 100%
+ht-degree: 90%
 ---
 # 导入轮廓
 
 了解如何将轮廓导入 Adobe Campaign。
 
->[!VIDEO](https://video.tv.adobe.com/v/344564?captions=chi_hans&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/342085?quality=12&learn=on){transcript=true}

@@ -34,10 +34,10 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '47'
-ht-degree: 100%
+ht-degree: 91%
 ---
 # 创建定位工作流
 
@@ -45,4 +45,4 @@ Adobe Campaign 使用工作流来执行定位活动、构建活动或执行 Adob
 
 了解如何使用定位工作流定义多个投放目标。
 
->[!VIDEO](https://video.tv.adobe.com/v/3450198?captions=chi_hans&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/342083?quality=12&learn=on){transcript=true}

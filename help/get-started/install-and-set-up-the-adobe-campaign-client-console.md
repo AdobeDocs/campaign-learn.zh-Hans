@@ -1,5 +1,5 @@
 ---
-title: 安装和设置 Adobe Campaign 客户端控制台
+title: 安装和设置Adobe Campaign客户端控制台
 description: 了解如何下载和安装 Adobe Campaign 客户端控制台，创建和管理与多个环境的连接，以及验证对 Adobe Campaign 客户端控制台的访问权限。
 feature: Client Console
 jira: KT-7827
@@ -29,10 +29,10 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '78'
-ht-degree: 100%
+ht-degree: 88%
 ---
 # 安装和设置 Adobe Campaign 客户端控制台
 

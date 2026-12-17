@@ -37,13 +37,13 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '44'
-ht-degree: 100%
+ht-degree: 88%
 ---
 # 创建和设计电子邮件投放
 
 了解创建电子邮件投放的过程，并了解如何设计和个性化电子邮件内容。
 
->[!VIDEO](https://video.tv.adobe.com/v/3444319?captions=chi_hans&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/333476?quality=12&learn=on){transcript=true}

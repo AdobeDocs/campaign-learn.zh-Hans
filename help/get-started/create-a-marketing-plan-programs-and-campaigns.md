@@ -25,14 +25,14 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '70'
-ht-degree: 100%
+ht-degree: 90%
 ---
 # 创建营销计划、项目和活动
 
 了解如何创建营销计划、项目和活动，为活动设置属性，并了解如何使用该计划。
 此视频将指导您完成一项练习，您可以在自己的实例中进行练习。
 
->[!VIDEO](https://video.tv.adobe.com/v/3426482?captions=chi_hans&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/333810?quality=12&learn=on){transcript=true}

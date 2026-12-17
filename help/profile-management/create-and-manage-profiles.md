@@ -1,5 +1,5 @@
 ---
-title: 创建和管理轮廓
+title: 创建和管理用户档案
 description: 了解如何访问轮廓数据，创建轮廓，以及对创建的内容进行排序和筛选，以便更轻松地使用功能。 您还将了解如何遵守《通用数据保护条例》(GDPR) 和《加州消费者隐私法案》(CCPA)。
 feature: Profiles
 jira: KT-7843
@@ -33,10 +33,10 @@ level_v2:
 topic_v2:
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '87'
-ht-degree: 100%
+ht-degree: 95%
 ---
 # 创建和管理轮廓
 
@@ -44,4 +44,4 @@ ht-degree: 100%
 
 此视频还说明了 Adobe Campaign 符合《一般数据保护条例》(GDPR) 和《加利福尼亚州消费者隐私法案》(CCPA) 的规定。
 
->[!VIDEO](https://video.tv.adobe.com/v/3452101?captions=chi_hans&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/334111?quality=12&learn=on){transcript=true}

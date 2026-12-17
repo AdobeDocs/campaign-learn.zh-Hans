@@ -1,5 +1,5 @@
 ---
-title: 电子邮件投放活动与投放活动对比
+title: 电子邮件投放活动与投放活动
 description: 此视频介绍了如何配置和使用投放模板。
 feature: Delivery Templates
 jira: KT-3232
@@ -14,10 +14,10 @@ product_v2:
 feature_v2:
   - id: fc09322a-8f3d-5905-be3d-96adfa806a40
     internal-label: Delivery Templates
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '59'
-ht-degree: 100%
+ht-degree: 89%
 ---
 
 # 电子邮件投放活动与投放活动对比
@@ -26,4 +26,4 @@ ht-degree: 100%
 
 此视频介绍了如何部署电子邮件投放模板。 它解释了电子邮件投放与投放工作流之间的区别。
 
->[!VIDEO](https://video.tv.adobe.com/v/27452?captions=chi_hans&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/24065?quality=12&learn=on){transcript=true}
